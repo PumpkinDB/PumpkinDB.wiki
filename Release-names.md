@@ -4,7 +4,7 @@
 * American Tonda
 * Amish Pie
 * Baby Bear
-* Baby Boo
+* Baby Boo **(0.1.0)**
 * Baby Pam Sugar Pie
 * Big Mac
 * Big Max
