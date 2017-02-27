@@ -47,6 +47,6 @@
 * Rock Star
 * Snack Jack
 * Valenciano
-* Wee-Be-Little
+* Wee-Be-Little **(0.2.0)**
 * White Ghost
 * Wolf
