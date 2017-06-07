@@ -1,6 +1,6 @@
 # Release names
 
-* Aladdin
+* Aladdin **(0.3.0)**
 * American Tonda
 * Amish Pie
 * Baby Bear
